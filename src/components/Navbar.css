@@ -1,0 +1,70 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 80px;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(200, 200, 200, 0.3);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* Logo circular (como en tu imagen) */
+.logo-circle {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #a45ee5, #6c42b2);
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+/* Enlaces del nav */
+.navbar-links {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-links a {
+  text-decoration: none;
+  font-weight: 500;
+  color: #333;
+  transition: color 0.3s ease;
+}
+
+.navbar-links a:hover {
+  color: #a45ee5;
+}
+
+/* Botón */
+.navbar-button {
+  background-color: white;
+  border: 1.5px solid #222;
+  border-radius: 20px;
+  padding: 8px 20px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.navbar-button:hover {
+  background-color: #222;
+  color: white;
+  transform: scale(1.03);
+}
+/* Categoría seleccionada */
+.categoria.activa {
+  background: linear-gradient(to right, #fce9e9, #f3f1f1);
+  border-left: 5px solid #c06363;
+  font-weight: 600;
+  transform: scale(1.03);
+}

@@ -1,0 +1,48 @@
+.mapa-seccion {
+  padding: 60px 80px;
+  background: #fff;
+  text-align: center;
+}
+
+.contenido-mapa {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.etiqueta {
+  display: inline-block;
+  background-color: #f5e4e4;
+  color: #8a2e2e;
+  padding: 6px 14px;
+  border-radius: 15px;
+  font-weight: 600;
+  font-size: 0.8rem;
+  margin-bottom: 10px;
+}
+
+.titulo-mapa {
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: #1c1c1c;
+  margin: 10px 0;
+}
+
+.descripcion-mapa {
+  color: #555;
+  max-width: 750px;
+  margin: 0 auto 40px auto;
+  line-height: 1.6;
+}
+
+.contenedor-mapa {
+  display: flex;
+  justify-content: center;
+}
+
+.contenedor-mapa iframe {
+  border: none;
+  border-radius: 20px;
+  width: 90%;
+  height: 450px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+}

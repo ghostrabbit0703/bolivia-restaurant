@@ -1,0 +1,12 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(to bottom, #dfe9f3 0%, #fef8e4 100%);
+  color: white;
+  text-align: center;
+}
+
+h1 {
+  margin-top: 40vh;
+  font-size: 3rem;
+}

@@ -1,0 +1,33 @@
+/* Reinicio básico */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  height: 100%;
+}
+
+/* Fondo tipo amanecer */
+.app-container {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #dfe9f3 0%, #fef8e4 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #333;
+  text-align: center;
+}
+
+/* Estilos del texto */
+h1 {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #a25aad; /* Lila elegante como en tus ejemplos */
+  margin-bottom: 10px;
+}
+
+p {
+  max-width: 600px;
+  font-size: 1.1rem;
+  color: #555;
+}
